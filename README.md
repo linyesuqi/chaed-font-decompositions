@@ -19,8 +19,21 @@ Coordinates refer to the image of the whole character in that font, which is not
 
 ## Fonts
 
-Song, Kai, Li, Shoujinshu, Yao, Zhunyuan (Founder); Hei, Fangsong, Weibei, Xingkai (macOS).
+The font files are not included, because their licences do not allow
+redistribution. To regenerate the decompositions, obtain them as follows:
 
+| Style      | File                        | Source                        |
+|------------|-----------------------------|-------------------------------|
+| Song       | FZSSJW.TTF                  | FounderType (foundertype.com) |
+| Kai        | FZKTJW.TTF                  | FounderType                   |
+| Li         | FZLSJW.TTF                  | FounderType                   |
+| Shoujinshu | FZSJSJW.TTF                 | FounderType                   |
+| Yao        | FZYTJW.TTF                  | FounderType                   |
+| Zhunyuan   | FZY3JW.TTF                  | FounderType                   |
+| Hei        | STHeiti Medium.ttc (face 1) | macOS                         |
+| Fangsong   | STFANGSO.ttf                | macOS                         |
+| Weibei     | WeibeiSC-Bold.otf           | macOS                         |
+| Xingkai    | Xingkai.ttc (face 0)        | macOS                         |
 ## How it was made
 
 With a semi-automatic tool (automatic proposal, clicks and watershed segmentation); every decomposition was checked by hand.
